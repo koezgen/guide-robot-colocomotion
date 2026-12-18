@@ -1,0 +1,10 @@
+{
+  "max_forward_mps": 0.50,
+  "max_reverse_mps": 0.50,
+  "max_turn_rad_s": 0.2,
+  "max_distance_from_start_m": 10,
+  "trial_max_seconds": 120,
+  "goal_position_tolerance_m": 0.06,
+  "goal_yaw_tolerance_deg": 4,
+  "no_progress_timeout_s": 8
+}

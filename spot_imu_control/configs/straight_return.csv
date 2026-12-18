@@ -1,0 +1,3 @@
+name,x_m,y_m,yaw_deg,speed_mps,hold_s,timeout_s
+forward,0.50,0,0,0.12,2,20
+return,0,0,0,0.12,2,20

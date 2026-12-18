@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Human-subject trial recordings: kept locally, not versioned.
+# Remove this line only if IRB/data-sharing terms allow publishing them.
+spot_imu_control/sessions/
+
+# Third-party clones (see spot-twin/README note in top-level README)
+spot-twin/mujoco_menagerie/
+spot-twin/.venv/
+
+# Turkish-language docs: kept locally, not published
+*_TR.md
+legacy/spot_imu_starter_cpp/README.md
+
+# Rendered replay videos (regenerate with spot-twin/replay_trial.py)
+spot-twin/replays/

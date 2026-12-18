@@ -1,0 +1,68 @@
+test_duplicate_and_missing_data_still_stale (test_clock_skew.ClockTests.test_duplicate_and_missing_data_still_stale) ... ok
+test_real_delay_ramp_not_absorbed (test_clock_skew.ClockTests.test_real_delay_ramp_not_absorbed) ... ok
+test_real_delay_step_still_rejected (test_clock_skew.ClockTests.test_real_delay_step_still_rejected) ... ok
+test_sensor_reset_requires_new_clock_fit (test_clock_skew.ClockTests.test_sensor_reset_requires_new_clock_fit) ... ok
+test_skew_does_not_accumulate_as_backlog (test_clock_skew.ClockTests.test_skew_does_not_accumulate_as_backlog) ... ok
+test_clock_rollover_duplicate_reset (test_core.CoreTests.test_clock_rollover_duplicate_reset) ... ok
+test_confidence_limits (test_core.CoreTests.test_confidence_limits) ... ok
+test_derivative_and_gyro_geometry (test_core.CoreTests.test_derivative_and_gyro_geometry) ... ok
+test_freshness_duplicate_and_growth (test_core.CoreTests.test_freshness_duplicate_and_growth) ... ok
+test_fusion_synthetic_pitch (test_core.CoreTests.test_fusion_synthetic_pitch) ... ok
+test_parse_bounds (test_core.CoreTests.test_parse_bounds) ... ok
+test_partial_line (test_core.CoreTests.test_partial_line) ... ok
+test_regression_irregular_long_run (test_core.CoreTests.test_regression_irregular_long_run) ... ok
+test_backpressure_and_stop (test_core.SinkTests.test_backpressure_and_stop) ... ok
+test_rpc_deadline_latches (test_core.SinkTests.test_rpc_deadline_latches) ... ok
+test_invalid_config (test_experiment.ExperimentTests.test_invalid_config) ... ok
+test_reset_preserves_selected_speed_but_clears_evidence (test_experiment.ExperimentTests.test_reset_preserves_selected_speed_but_clears_evidence) ... ok
+test_sign_limits_slew_and_duplicates (test_experiment.ExperimentTests.test_sign_limits_slew_and_duplicates) ... ok
+test_stable_windows_record_angle_not_target (test_experiment.ExperimentTests.test_stable_windows_record_angle_not_target) ... ok
+test_stationary_or_high_sway_is_not_stable (test_experiment.ExperimentTests.test_stationary_or_high_sway_is_not_stable) ... ok
+test_turn_or_goal_gate_holds_speed_and_resets_window (test_experiment.ExperimentTests.test_turn_or_goal_gate_holds_speed_and_resets_window) ... ok
+test_up_down_and_constant_angle (test_experiment.ExperimentTests.test_up_down_and_constant_angle) ... ok
+test_fanout_processing_and_disconnect (test_integration.IntegrationTests.test_fanout_processing_and_disconnect) ... ok
+test_freeroam_sends_motion_then_stops_on_imu_fault (test_mobility.DriveFaultTests.test_freeroam_sends_motion_then_stops_on_imu_fault) ... fusion synthetic RMSE = 0.07584 deg
+MOVING. q + Enter or Ctrl+C stops. External robot E-stop remains active.
+ok
+test_anchor_transform (test_mobility.MobilityTests.test_anchor_transform) ... ok
+test_blocked_progress_abort (test_mobility.MobilityTests.test_blocked_progress_abort) ... ok
+test_invalid_config_route (test_mobility.MobilityTests.test_invalid_config_route) ... ok
+test_policy_deadband_limits_slew (test_mobility.MobilityTests.test_policy_deadband_limits_slew) ... ok
+test_route_requires_pose_and_settle (test_mobility.MobilityTests.test_route_requires_pose_and_settle) ... ok
+test_100004_us_gap_keeps_bias_and_clock (test_packet_recovery.GapTests.test_100004_us_gap_keeps_bias_and_clock) ... ok
+test_reboot_and_long_gap_still_require_recalibration (test_packet_recovery.GapTests.test_reboot_and_long_gap_still_require_recalibration) ... ok
+test_trend_not_ready_does_not_invalidate_attitude (test_packet_recovery.GapTests.test_trend_not_ready_does_not_invalidate_attitude) ... ok
+test_uploaded_failure_logs_do_not_reset_short_gaps (test_packet_recovery.GapTests.test_uploaded_failure_logs_do_not_reset_short_gaps) ... ok
+test_no_automatic_resume (test_packet_recovery.PauseTests.test_no_automatic_resume) ... MOVING. q + Enter or Ctrl+C stops. External robot E-stop remains active.
+PAUSED: test dropout. When stable, r + Enter resumes; q stops.
+ok
+test_pause_zero_commands_until_manual_resume (test_packet_recovery.PauseTests.test_pause_zero_commands_until_manual_resume) ... MOVING. q + Enter or Ctrl+C stops. External robot E-stop remains active.
+PAUSED: test dropout. When stable, r + Enter resumes; q stops.
+RESUMED by operator.
+FREEROAM  pitch=11.5deg pose=(0.00,0.00) imu_age=0ms cmds=4
+ok
+test_real_reset_aborts_even_while_paused (test_packet_recovery.PauseTests.test_real_reset_aborts_even_while_paused) ... MOVING. q + Enter or Ctrl+C stops. External robot E-stop remains active.
+PAUSED: test dropout. When stable, r + Enter resumes; q stops.
+ok
+test_adaptive_auto_start_and_stable_angle_record (test_runner.RunnerTests.test_adaptive_auto_start_and_stable_angle_record) ... ok
+test_csv_route_end_to_end (test_runner.RunnerTests.test_csv_route_end_to_end) ... ok
+test_reject_synthetic_imu_for_real_robot (test_runner.RunnerTests.test_reject_synthetic_imu_for_real_robot) ... ok
+test_blocked_feedback (test_sdk.SDKTests.test_blocked_feedback) ... skipped 'Install/use existing bosdyn-client to run SDK tests'
+test_goal_proto (test_sdk.SDKTests.test_goal_proto) ... skipped 'Install/use existing bosdyn-client to run SDK tests'
+test_one_inflight_and_expiry_arguments (test_sdk.SDKTests.test_one_inflight_and_expiry_arguments) ... skipped 'Install/use existing bosdyn-client to run SDK tests'
+test_robot_state_transform_freshness (test_sdk.SDKTests.test_robot_state_transform_freshness) ... skipped 'Install/use existing bosdyn-client to run SDK tests'
+test_velocity_proto (test_sdk.SDKTests.test_velocity_proto) ... skipped 'Install/use existing bosdyn-client to run SDK tests'
+test_fragmented_uart_and_graceful_shutdown (test_serial.SerialTests.test_fragmented_uart_and_graceful_shutdown) ... skipped 'Requires pyserial and POSIX pty'
+test_operator_can_cancel_before_calibration (test_startup.StartupTests.test_operator_can_cancel_before_calibration) ... CALIBRATING: leave the bar stationary. Wait for the sound before gripping it.
+ok
+test_sound_follows_calibration_and_countdown (test_startup.StartupTests.test_sound_follows_calibration_and_countdown) ... CALIBRATING: leave the bar stationary. Wait for the sound before gripping it.
+CALIBRATION COMPLETE — hold the bar and get ready to start the experiment.
+Hold the bar: 1s remaining before start preparation.
+ok
+test_absent_viewer_and_nonfinite_are_nonblocking (test_telemetry.TelemetryTests.test_absent_viewer_and_nonfinite_are_nonblocking) ... ok
+test_loopback_monitor_receives_without_matlab (test_telemetry.TelemetryTests.test_loopback_monitor_receives_without_matlab) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 35.145s
+
+OK (skipped=6)
